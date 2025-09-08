@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VALORANT & Cypher: 전술 분석 블로그</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&family=Noto+Sans+KR:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" integrity="sha512-1ycn6IcaQQ40/MKBW2W4Rhis/DbILU74C1vSrLJxCq57o941Ym01SwNsOMqvEBFlcgUa6xLiPY/NS5R+E6ztJQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+<body data-theme="cypher">
+
+    <div id="scroll-progress-bar"></div>
+
+
+    <div class="custom-cursor"></div>
+
+    <div id="preloader">
+    <div class="cypher-logo"></div>
+  
+</div>
+
+    <header class="main-header">
+        <div class="container">
+            <h1><a href="/">AGENT LOG</a></h1>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#">전술 분석</a></li>
+                    <li><a href="#">요원 가이드</a></li>
+                    <li><a href="#">최신 소식</a></li>
+                    <li><a href="#">About</a></li>
+                </ul>
+            </nav>
+
+            <div class="theme-switcher">
+                <button class="theme-btn active" data-theme="cypher" title="Cypher Theme">
+                    <span class="theme-icon"></span>
+                </button>
+                <button class="theme-btn" data-theme="neon" title="Neon Theme">
+                    <span class="theme-icon"></span>
+                </button>
+                <button class="theme-btn" data-theme="chamber" title="Chamber Theme">
+                    <span class="theme-icon"></span>
+                </button>
+                <button class="theme-btn" data-theme="astra" title="Astra Theme">
+                    <span class="theme-icon"></span>
+                </button>
+                <button class="theme-btn" data-theme="jett" title="Jett Theme">
+                    <span class="theme-icon"></span>
+                </button>
+                <button class="theme-btn" data-theme="reyna" title="Reyna Theme">
+                    <span class="theme-icon"></span>
+                </button>
+                <button class="theme-btn" data-theme="omen" title="Omen Theme">
+                    <span class="theme-icon"></span>
+                </button>
+                <button class="theme-btn" data-theme="fade" title="Fade Theme">
+                    <span class="theme-icon"></span>
+                </button>
+            </div>
+            </div>
+    </header>
+
+    <div class="hero-section">
+        <div class="container">
+            <h2 class="decode-text">정보가 승리를 만든다.</h2>
+            <p>발로란트의 깊은 전략과 사이퍼의 정보전에 대한 모든 것을 탐구합니다.</p>
+            <form class="search-bar">
+                <input type="text" placeholder="필요한 정보를 입력하세요.">
+                <button type="submit">SEARCH</button>
+            </form>
+        </div>
+    </div>
+
+    <main class="main-content container">
+        <section class="posts-section">
+            <div class="section-header">
+                <h3 class="section-title"><span>최신 정보 브리핑</span></h3>
+                <div class="post-filter">
+                    <button class="filter-btn active" data-filter="all">전체</button>
+                    <button class="filter-btn" data-filter="전술-분석">전술 분석</button>
+                    <button class="filter-btn" data-filter="요원-가이드">요원 가이드</button>
+                    <button class="filter-btn" data-filter="최신-소식">최신 소식</button>
+                </div>
+            </div>
+
+            <a href="#" class="post-card-link" data-category="전술-분석">
+                <article class="post-card">
+                    <div class="post-meta">
+                        <span class="category">전술 분석</span>
+                        <span class="date">2025년 09월 08일</span>
+                    </div>
+                    <h4 >사이퍼의 바인드 B사이트 방어 전략 (필수 라인업 포함)</h4>
+                    <p>바인드 맵에서 사이퍼가 B사이트를 완벽하게 방어할 수 있는 효율적인 함정 설치 라인업과 스파이캠 활용법을 상세히 분석합니다...</p>
+                    <div class="post-tags">
+                        <span>#Cypher</span>
+                        <span>#Bind</span>
+                        <span>#Defensive</span>
+                    </div>
+                </article>
+            </a>
+
+            <a href="#" class="post-card-link" data-category="요원-가이드">
+                <article class="post-card">
+                    <div class="post-meta">
+                        <span class="category">요원 가이드</span>
+                        <span class="date">2025년 09월 06일</span>
+                    </div>
+                    <h4>요루 리워크 이후 변화된 플레이 스타일 심층 분석</h4>
+                    <p>요루의 최근 리워크가 그의 플레이 스타일에 어떤 영향을 미쳤는지, 공격 및 수비 상황에서의 역할 변화를 집중적으로 다룹니다...</p>
+                    <div class="post-tags">
+                        <span>#Yoru</span>
+                        <span>#Rework</span>
+                        <span>#Aggressive</span>
+                    </div>
+                </article>
+            </a>
+
+            <a href="#" class="post-card-link" data-category="최신-소식">
+                <article class="post-card">
+                    <div class="post-meta">
+                        <span class="category">최신 소식</span>
+                        <span class="date">2025년 09월 03일</span>
+                    </div>
+                    <h4>EPISODE 07 ACT III 패치 노트 주요 변경점 요약</h4>
+                    <p>최신 패치에서 변경된 요원 밸런스, 맵 로테이션, 그리고 새로운 스킨 번들에 대한 정보를 빠르게 확인하세요...</p>
+                    <div class="post-tags">
+                        <span>#PatchNote</span>
+                        <span>#Episode7</span>
+                        <span>#Update</span>
+                    </div>
+                </article>
+            </a>
+        </section>
+
+        <aside class="sidebar">
+            <div class="widget">
+                <h3 class="widget-title"><span>인기 태그</span></h3>
+                <div class="tag-cloud">
+                    <a href="#">#Cypher</a>
+                    <a href="#">#Bind</a>
+                    <a href="#">#Haven</a>
+                    <a href="#">#Attacking</a>
+                    <a href="#">#Defensive</a>
+                    <a href="#">#Lineup</a>
+                    <a href="#">#Yoru</a>
+                    <a href="#">#Raze</a>
+                    <a href="#">#Controller</a>
+                    <a href="#">#Duelist</a>
+                    <a href="#">#Strategy</a>
+                </div>
+            </div>
+
+            <div class="widget">
+                <h3 class="widget-title"><span>보관된 정보</span></h3>
+                <ul>
+                    <li><a href="#">2025년 9월</a></li>
+                    <li><a href="#">2025년 8월</a></li>
+                    <li><a href="#">2025년 7월</a></li>
+                </ul>
+            </div>
+        </aside>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+            <p>&copy; 2025 CYPHER LOG. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+  <div class="fab-container">
+        <div class="fab-icon" id="fabIcon">
+            <i class="fas fa-ellipsis-h"></i> </div>
+        <div class="modal-menu-info" id="modalMenuInfo">
+            <div class="modal-content">
+                <h3>Menu & Info</h3>
+                <p>환영합니다! 이곳에서 유용한 링크를 찾으실 수 있습니다.</p>
+                <a href="YOUR_GITHUB_PROFILE_URL" target="_blank" class="modal-button github-button">
+                    <i class="fab fa-github"></i> My GitHub
+                </a>
+                <button class="modal-button close-button" id="closeModal">닫기</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+
+
+// --- 1. Preloader & 초기 애니메이션 ---
+window.addEventListener('load', () => {
+    const preloader = document.getElementById('preloader');
+    if (!preloader) return;
+
+    // 1. 12개의 scan-line 요소를 동적으로 생성하여 preloader에 추가
+    const numberOfLines = 12;
+    for (let i = 0; i < numberOfLines; i++) {
+        const lineElement = document.createElement('div');
+        lineElement.classList.add('scan-line');
+        preloader.appendChild(lineElement);
+    }
+
+    // 2. 동적으로 생성된 모든 scan-line 요소를 선택
+    const scanLines = preloader.querySelectorAll('.scan-line');
+
+    // 3. 각 라인에 대해 기존 애니메이션 로직을 그대로 실행
+    scanLines.forEach(line => {
+        let startTop, startLeft, rotation, origin, length;
+        
+        const edge = Math.floor(Math.random() * 4); 
+        const angleOffset = (Math.random() - 0.5) * 60;
+
+        switch (edge) {
+            case 0: // 상단
+                startTop = '0%';
+                startLeft = `${Math.random() * 100}%`;
+                rotation = 90 + angleOffset;
+                origin = 'top left';
+                length = window.innerHeight * 1.5;
+                break;
+            case 1: // 좌측
+                startTop = `${Math.random() * 100}%`;
+                startLeft = '0%';
+                rotation = 0 + angleOffset;
+                origin = 'top left';
+                length = window.innerWidth * 1.5;
+                break;
+            case 2: // 우측
+                startTop = `${Math.random() * 100}%`;
+                startLeft = '100%';
+                rotation = 180 + angleOffset;
+                origin = 'top right';
+                length = window.innerWidth * 1.5;
+                break;
+            case 3: // 하단
+                startTop = '100%';
+                startLeft = `${Math.random() * 100}%`;
+                rotation = -90 + angleOffset;
+                origin = 'bottom left';
+                length = window.innerHeight * 1.5;
+                break;
+        }
+
+        // 계산된 스타일을 한 번에 적용
+        Object.assign(line.style, {
+            top: startTop,
+            left: startLeft,
+            transformOrigin: origin,
+            transform: `rotate(${rotation}deg)`
+        });
+        
+        // 무작위 지연 후 라인 확장 애니메이션 실행
+        setTimeout(() => {
+            line.style.width = `${length}px`;
+        }, Math.random() * 500);
+    });
+
+    // 4. 최소 지연 시간 후 Preloader 숨기기 시작
+    setTimeout(() => {
+        preloader.classList.add('loaded');
+        
+        // 5. CSS fade-out 트랜지션이 완료되면 preloader 요소 자체를 DOM에서 완전히 제거
+        preloader.addEventListener('transitionend', () => {
+            preloader.remove();
+        });
+
+        // startTextDecodingAnimation(); // 필요 시 주석 해제
+    }, 800);
+});
+/**
+ * 제목 텍스트 디코딩 애니메이션을 실행하는 함수
+ */
+function startTextDecodingAnimation() {
+    const decodeElements = document.querySelectorAll('.decode-text');
+    if (decodeElements.length === 0) return;
+
+    const chars = "!<>-_\\/[]{}—=+*^?#________";
+
+    const runAnimation = (el) => {
+        const originalText = el.dataset.text || el.innerText;
+        el.dataset.text = originalText; // 원본 텍스트 저장
+        let iteration = 0;
+        
+        let interval = setInterval(() => {
+            el.innerText = originalText.split("")
+                .map((letter, index) => {
+                    if(index < iteration) {
+                        return originalText[index];
+                    }
+                    return chars[Math.floor(Math.random() * chars.length)];
+                })
+                .join("");
+
+            if(iteration >= originalText.length){
+                clearInterval(interval);
+            }
+            iteration += 1 / 3;
+        }, 30); // 속도를 30ms으로 조정
+    };
+
+    decodeElements.forEach((el, index) => {
+        setTimeout(() => {
+            runAnimation(el);
+        }, index * 200); // 각 요소마다 순차적으로 실행
+    });
+}
+
+
+// --- 2. DOM 기반 인터랙션 ---
+// DOM이 준비되면 바로 실행됩니다.
+document.addEventListener('DOMContentLoaded', () => {
+
+    // 초기화 함수 실행
+    initThemeSwitcher();
+    initCustomCursor();
+    initPostFiltering();
+    initScrollReveal();
+    
+    // 마우스 위치는 한 번만 추적
+    document.addEventListener('mousemove', e => {
+        // 마우스 스포트라이트 효과
+        document.documentElement.style.setProperty('--x', e.clientX + 'px');
+        document.documentElement.style.setProperty('--y', e.clientY + 'px');
+        
+        // 커스텀 커서 위치 업데이트
+        const cursor = document.querySelector('.custom-cursor');
+        if(cursor) {
+            cursor.style.left = e.clientX + 'px';
+            cursor.style.top = e.clientY + 'px';
+        }
+    });
+
+});
+
+/**
+ * 테마 스위처 기능 초기화
+ */
+function initThemeSwitcher() {
+    const themeButtons = document.querySelectorAll('.theme-btn');
+    const body = document.body;
+
+    if (themeButtons.length === 0) return;
+
+    const setTheme = (theme) => {
+        body.dataset.theme = theme;
+        localStorage.setItem('selectedTheme', theme);
+
+        themeButtons.forEach(btn => {
+            btn.classList.toggle('active', btn.dataset.theme === theme);
+        });
+    };
+
+    themeButtons.forEach(button => {
+        button.addEventListener('click', () => {
+            setTheme(button.dataset.theme);
+        });
+    });
+
+    const savedTheme = localStorage.getItem('selectedTheme') || body.dataset.theme || 'cypher';
+    setTheme(savedTheme);
+}
+
+/**
+ * 커스텀 커서 기능 초기화
+ */
+function initCustomCursor() {
+    const cursor = document.querySelector('.custom-cursor');
+    const hoverTargets = document.querySelectorAll('a, button, .filter-btn, .theme-btn');
+    
+    if (!cursor) return;
+
+    hoverTargets.forEach(target => {
+        target.addEventListener('mouseenter', () => cursor.classList.add('link-hover'));
+        target.addEventListener('mouseleave', () => cursor.classList.remove('link-hover'));
+    });
+}
+
+/**
+ * 포스트 필터링 기능 초기화
+ */
+function initPostFiltering() {
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const postCards = document.querySelectorAll('.post-card-link');
+
+    if (filterButtons.length === 0) return;
+
+    filterButtons.forEach(button => {
+        button.addEventListener('click', () => {
+            const currentActive = document.querySelector('.filter-btn.active');
+            if (currentActive) currentActive.classList.remove('active');
+            button.classList.add('active');
+
+            const filter = button.dataset.filter;
+
+            postCards.forEach(card => {
+                const isVisible = filter === 'all' || card.dataset.category.replace(/\s+/g, '-') === filter;
+                card.classList.toggle('hide', !isVisible);
+            });
+        });
+    });
+}
+
+/**
+ * 스크롤에 따른 요소 표시 효과 초기화
+ */
+function initScrollReveal() {
+    const revealElements = document.querySelectorAll('.post-card-link');
+    if (revealElements.length === 0) return;
+
+    const revealObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('visible');
+                observer.unobserve(entry.target);
+            }
+        });
+    }, {
+        threshold: 0.1 // 요소가 10% 보이면 실행
+    });
+
+    revealElements.forEach(el => {
+        revealObserver.observe(el);
+    });
+}
+// 스크롤 이벤트가 발생할 때 실행될 함수
+window.onscroll = function() {
+    updateProgressBar();
+};
+
+function updateProgressBar() {
+    // 현재 스크롤 위치
+    let scrollTop = document.documentElement.scrollTop || document.body.scrollTop;
+    
+    // 전체 스크롤 가능한 높이
+    // (전체 문서 높이에서 브라우저 창의 높이를 뺌)
+    let scrollHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+    
+    // 스크롤 진행률을 퍼센트로 계산
+    let scrolled = (scrollTop / scrollHeight) * 100;
+    
+    // 계산된 퍼센트 값으로 프로그레스 바의 너비를 설정
+    document.getElementById("scroll-progress-bar").style.width = scrolled + "%";
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+    const fabIcon = document.getElementById('fabIcon');
+    const modalMenuInfo = document.getElementById('modalMenuInfo');
+    const closeModal = document.getElementById('closeModal');
+    let isModalOpen = false; // 모달 열림 상태 추적
+
+    // FAB 아이콘 클릭 시 모달 토글
+    fabIcon.addEventListener('click', (event) => {
+        event.stopPropagation(); // 이벤트 버블링 방지
+        toggleModal();
+    });
+
+    // 닫기 버튼 클릭 시 모달 닫기
+    closeModal.addEventListener('click', (event) => {
+        event.stopPropagation(); // 이벤트 버블링 방지
+        closeModalFunction();
+    });
+
+    // 모달 외부 클릭 시 모달 닫기
+    document.addEventListener('click', (event) => {
+        if (isModalOpen && !modalMenuInfo.contains(event.target) && !fabIcon.contains(event.target)) {
+            closeModalFunction();
+        }
+    });
+
+    // ESC 키 눌렀을 때 모달 닫기
+    document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape' && isModalOpen) {
+            closeModalFunction();
+        }
+    });
+
+    function toggleModal() {
+        if (isModalOpen) {
+            closeModalFunction();
+        } else {
+            openModalFunction();
+        }
+    }
+
+    function openModalFunction() {
+        modalMenuInfo.classList.add('active');
+        isModalOpen = true;
+    }
+
+    function closeModalFunction() {
+        modalMenuInfo.classList.remove('active');
+        isModalOpen = false;
+    }
+});
+    </script>
+</body>
+</html>
